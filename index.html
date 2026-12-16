@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nature – Explore, Learn, Protect (Menu & Pledge)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#home">🍃 Nature</a>
+  <button id="burger" aria-label="Toggle menu">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#menu">Nature Menu</a><a href="#facts">Facts</a><a href="#tips">Tips</a><a href="#contact">Contact</a>
+    <button class="cartbtn" id="openCart">🌱 Pledge (<span id="count">0</span>)</button>
+  </nav>
+</div></header>
+
+<div class="hero" id="home">
+  <h1>Discover the Beauty of Nature</h1>
+  <p>Browse the nature menu, then make a pledge to help protect our planet.</p>
+  <a class="btn" href="#menu">Open Nature Menu</a>
+</div>
+
+<section id="menu"><div class="wrap">
+  <h2>🍃 Nature Menu 🍃</h2>
+  <p class="sub">Explore, learn and join an activity. Add items to your pledge.</p>
+  <div class="tabs" id="tabs"></div>
+  <input id="search" type="search" placeholder="Search nature…">
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="facts"><div class="wrap">
+  <h2>Nature Facts</h2><p class="sub">Little things worth knowing.</p>
+  <div class="facts">
+    <div class="box">🌳 Forests cover about 31% of the world’s land.</div>
+    <div class="box">🐝 Bees pollinate much of the food we eat.</div>
+    <div class="box">🌊 Oceans produce over half of our oxygen.</div>
+    <div class="box">🦋 Butterflies taste with their feet.</div>
+  </div>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <h2>Nature Tips</h2>
+  <div class="tips">
+    <div style="font-size:3.5rem">💡</div>
+    <ul><li>Reduce, Reuse, Recycle.</li><li>Save Water and Energy.</li><li>Plant More Trees.</li><li>Keep Our Land Clean.</li></ul>
+    <div class="slogan">Together for a Greener Tomorrow</div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="sub">✉ contact@natureinfo.com &nbsp;•&nbsp; 📞 +63 912 345 6789</p>
+</div></section>
+
+<footer>🍃 Nature – Explore • Learn • Protect<br>© 2026 Nature. All Rights Reserved.</footer>
+
+<div id="overlay"></div>
+<aside id="cart" aria-label="Your pledge">
+  <h3>Your Pledge <button id="close" aria-label="Close">✕</button></h3>
+  <div id="lines"></div>
+  <div class="sum">
+    <div><span>Items</span><span id="items">0</span></div>
+    <div><span>Subtotal</span><span id="sub">$0.00</span></div>
+    <div class="tot"><span>Total</span><span id="tot">$0.00</span></div>
+  </div>
+  <input id="cname" placeholder="Your name">
+  <input id="cemail" type="email" placeholder="Your email">
+  <button class="btn" id="place">Submit Pledge</button>
+</aside>
+<div id="toast"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
